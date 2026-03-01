@@ -1,0 +1,194 @@
+body {
+  width: 360px;
+  max-height: 480px;
+  margin: 0;
+  padding: 12px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  color: #1a1a1a;
+  background: #f5f6f8;
+}
+
+header {
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #d0d4db;
+}
+
+h1 {
+  margin: 0;
+  font-size: 18px;
+  color: #2c5282;
+}
+
+.subtitle {
+  margin: 4px 0 0 0;
+  color: #666;
+  font-size: 12px;
+}
+
+.hint {
+  margin: 0 0 10px 0;
+  font-size: 11px;
+  color: #718096;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.actions button {
+  padding: 8px 12px;
+  font-size: 12px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  background: #fff;
+  color: #2d3748;
+  cursor: pointer;
+}
+
+.actions button:hover:not(:disabled) {
+  background: #edf2f7;
+  border-color: #2c5282;
+  color: #2c5282;
+}
+
+.actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#btnAnalyze {
+  background: #2c5282;
+  color: #fff;
+  border-color: #2c5282;
+}
+
+#btnAnalyze:hover:not(:disabled) {
+  background: #2b6cb0;
+  color: #fff;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.loading {
+  padding: 12px;
+  color: #718096;
+  font-size: 13px;
+}
+
+.error {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #fed7d7;
+  color: #c53030;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.result {
+  overflow-y: auto;
+  max-height: 420px;
+}
+
+.result section {
+  margin-bottom: 14px;
+}
+
+.result h2 {
+  margin: 0 0 6px 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #4a5568;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.framework-label {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2c5282;
+}
+
+.frameworks-list {
+  margin: 4px 0 0 0;
+  font-size: 11px;
+  color: #4a5568;
+}
+
+.css-frameworks-label {
+  margin: 0 0 6px 0;
+  font-size: 12px;
+  color: #2d3748;
+}
+
+.stylesheets-list {
+  margin: 0;
+  padding-left: 18px;
+  list-style: none;
+}
+
+.stylesheets-list li {
+  margin: 4px 0;
+  font-size: 12px;
+  color: #4a5568;
+  word-break: break-all;
+}
+
+.tech-section .tech-list {
+  margin: 0;
+  font-size: 12px;
+  color: #4a5568;
+}
+
+.partial-notice {
+  margin: 6px 0 0 0;
+  font-size: 11px;
+  color: #b7791f;
+}
+
+.scripts ul,
+.tree-list {
+  margin: 0;
+  padding-left: 18px;
+  list-style: none;
+}
+
+.scripts li {
+  margin: 4px 0;
+  font-size: 12px;
+  color: #4a5568;
+  word-break: break-all;
+}
+
+.tree-list li {
+  margin: 2px 0;
+  font-size: 12px;
+  color: #2d3748;
+}
+
+.tree-toggle {
+  cursor: pointer;
+  color: #2c5282;
+}
+
+.tree-toggle:hover {
+  text-decoration: underline;
+}
+
+.tree-children.hidden {
+  display: none;
+}
+
+.no-components {
+  margin: 0;
+  font-size: 12px;
+  color: #718096;
+  font-style: italic;
+}

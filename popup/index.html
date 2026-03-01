@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stack Lens</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Stack Lens</h1>
+    <p class="subtitle">Architecture Visualizer</p>
+  </header>
+  <main>
+    <p class="hint">Large apps may take a while.</p>
+    <div class="actions">
+      <button type="button" id="btnAnalyze" aria-label="Analyze page architecture">Analyze</button>
+      <button type="button" id="btnSave" disabled aria-label="Save schema for comparison">Save schema</button>
+      <button type="button" id="btnExport" disabled aria-label="Download schema as JSON">Export JSON</button>
+    </div>
+    <div id="loading" class="loading hidden" role="status" aria-live="polite">Analyzing…</div>
+    <div id="error" class="error hidden" role="alert"></div>
+    <div id="result" class="result hidden">
+      <section class="stack" aria-labelledby="stack-heading">
+        <h2 id="stack-heading">Stack</h2>
+        <p id="frameworkLabel" class="framework-label"></p>
+        <p id="frameworksList" class="frameworks-list"></p>
+        <p id="partialNotice" class="partial-notice hidden" role="status"></p>
+      </section>
+      <section class="css-section" aria-labelledby="css-heading">
+        <h2 id="css-heading">CSS / Styles</h2>
+        <p id="cssFrameworksLabel" class="css-frameworks-label"></p>
+        <ul id="stylesheetsList" class="stylesheets-list"></ul>
+      </section>
+      <section class="tech-section" aria-labelledby="tech-heading">
+        <h2 id="tech-heading">Other technologies</h2>
+        <p id="techList" class="tech-list"></p>
+      </section>
+      <section class="scripts" aria-labelledby="scripts-heading">
+        <h2 id="scripts-heading">Scripts</h2>
+        <ul id="scriptsList"></ul>
+      </section>
+      <section class="components" aria-labelledby="components-heading">
+        <h2 id="components-heading">Components</h2>
+        <div id="componentsTree" class="tree" role="tree"></div>
+        <p id="noComponents" class="no-components hidden" role="status">Components not available</p>
+      </section>
+    </div>
+  </main>
+  <script src="../shared/constants.js"></script>
+  <script src="../shared/schema-builder.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

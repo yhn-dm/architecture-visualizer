@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Stack Lens",
+  "version": "0.1.0",
+  "description": "Shows the framework and component structure detected on the page (development/audit).",
+  "permissions": ["activeTab", "scripting", "storage", "downloads"],
+  "background": { "service_worker": "service-worker.js" },
+  "action": {
+    "default_popup": "popup/index.html",
+    "default_title": "Analyze architecture",
+    "default_icon": { "16": "icons/16.png", "48": "icons/48.png" }
+  },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png" }
+}
